@@ -1,5 +1,5 @@
 ---
-name: incident-postmortem
+name: incident-postmortem-fr
 description: Rédige un post-mortem sans recherche de coupable à partir de notes brutes, de conversations et d'horodatages : synthèse, impact, chronologie, causes racines et facteurs aggravants, points positifs, actions avec responsable. À utiliser après une panne, un incident de sécurité ou un incident majeur à documenter pour l'équipe, la direction ou un client.
 ---
 

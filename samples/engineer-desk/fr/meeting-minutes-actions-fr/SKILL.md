@@ -1,5 +1,5 @@
 ---
-name: meeting-minutes-actions
+name: meeting-minutes-actions-fr
 description: Transforme des notes ou une transcription de réunion en compte rendu concis avec décisions, actions (pilote, date) et points ouverts, et rédige le mail d'envoi. À utiliser après une réunion de projet, de conception, de synchronisation ou d'avancement.
 ---
 

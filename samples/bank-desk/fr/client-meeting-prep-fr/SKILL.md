@@ -1,5 +1,5 @@
 ---
-name: client-meeting-prep
+name: client-meeting-prep-fr
 description: Prépare une fiche de rendez-vous d'une page à partir des notes et chiffres fournis, avec questions à poser et suites à donner. À utiliser avant un rendez-vous avec un client professionnel ou particulier. Ne recommande ni produit ni décision de crédit.
 ---
 

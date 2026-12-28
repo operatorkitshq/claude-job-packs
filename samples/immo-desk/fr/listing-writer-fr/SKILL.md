@@ -1,5 +1,5 @@
 ---
-name: listing-writer
+name: listing-writer-fr
 description: Rédige des annonces et descriptifs de biens à vendre ou à louer, exacts et attractifs, en plusieurs longueurs et pour plusieurs canaux. À utiliser quand l'agent donne les caractéristiques, notes ou photos d'un bien et a besoin d'une annonce, d'un titre, d'un texte pour portail ou d'une version courte pour les réseaux.
 ---
 

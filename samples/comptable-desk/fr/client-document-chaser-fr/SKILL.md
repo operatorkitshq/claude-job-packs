@@ -1,5 +1,5 @@
 ---
-name: client-document-chaser
+name: client-document-chaser-fr
 description: Rédige et planifie des relances courtoises et graduées pour les pièces manquantes des clients (factures, relevés, justificatifs). À utiliser quand un client tarde à envoyer ses pièces ou qu'il faut relancer plusieurs dossiers d'un coup.
 ---
 

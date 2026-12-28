@@ -1,5 +1,5 @@
 ---
-name: review-responder
+name: review-responder-fr
 description: Rédige les réponses publiques aux avis clients, positifs ou négatifs, et repère les motifs récurrents. À utiliser pour répondre aux avis de votre site, Google, Trustpilot ou d'une marketplace.
 ---
 

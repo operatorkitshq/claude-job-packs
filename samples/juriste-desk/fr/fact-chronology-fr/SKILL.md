@@ -1,5 +1,5 @@
 ---
-name: fact-chronology
+name: fact-chronology-fr
 description: Chronologie des faits à partir des pièces. À utiliser quand l'utilisateur veut une frise datée tirée de courriels, contrats, notes ou d'un dossier.
 ---
 
