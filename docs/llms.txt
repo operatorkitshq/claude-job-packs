@@ -13,3 +13,14 @@
 - [Pro Desk Bundle](https://operatorkitshq.github.io/claude-job-packs/pro-desk-bundle/): All four job packs for Claude: Accountant, Property Agent, Counsel and Merchant. 40 skills, English and French, one price. 129 EUR.
 
 Free sample skills: https://github.com/operatorkitshq/claude-job-packs
+
+## Guides
+
+- [How accountants use Claude: 10 tasks and prompts](https://operatorkitshq.github.io/claude-job-packs/guides/claude-for-accountants/): Practical guide for accountants and bookkeepers: 10 jobs Claude can draft for you (document chasing, bank reconciliation, VAT prep, year-end, engagement letters) with example prompts and guardrails.
+- [How real estate agents use Claude: 10 tasks and prompts](https://operatorkitshq.github.io/claude-job-packs/guides/claude-for-real-estate-agents/): Guide for real estate agents: listings, enquiry replies, viewing reports, follow-ups, valuation briefs and negotiation emails drafted by Claude, with example prompts and fair-housing guardrails.
+- [How lawyers use Claude safely: 10 tasks and prompts](https://operatorkitshq.github.io/claude-job-packs/guides/claude-for-lawyers/): Guide for lawyers and in-house counsel: first-pass contract review, clause drafting, chronologies, demand letters, research memos and time entries with Claude, plus anti-hallucination rules.
+- [How online store owners use Claude: 10 tasks and prompts](https://operatorkitshq.github.io/claude-job-packs/guides/claude-for-online-stores/): Guide for Shopify, WooCommerce and Etsy sellers: product pages, support replies, review answers, email flows, weekly sales reports and ad copy with Claude, with example prompts.
+- [How bankers use Claude: 10 tasks and prompts](https://operatorkitshq.github.io/claude-job-packs/guides/claude-for-bankers/): Guide for relationship managers, credit analysts and compliance officers: credit memos, SME financial analysis, KYC file checks, alert narratives and complaint replies with Claude, with guardrails.
+- [How IT teams use Claude: 10 tasks and prompts](https://operatorkitshq.github.io/claude-job-packs/guides/claude-for-it-teams/): Guide for IT admins, service desks and MSPs: incident postmortems, ticket triage, change requests, runbooks, outage messages and monthly reports with Claude, with safety rules.
+- [How engineers use Claude: 10 tasks and prompts](https://operatorkitshq.github.io/claude-job-packs/guides/claude-for-engineers/): Guide for engineering teams: technical reports, requirement specs, design reviews, FMEA tables, site visit reports, RFI answers and 8D reports with Claude, units explicit and nothing invented.
+- [How to install Claude skills (Claude app and Claude Code)](https://operatorkitshq.github.io/claude-job-packs/guides/how-to-install-claude-skills/): Step-by-step guide: what Claude skills are, how to upload a skill zip in claude.ai, how to install skills in Claude Code, and how to set up a Project with instructions and templates.
