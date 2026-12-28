@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://operatorkitshq.github.io/claude-job-packs/sitemap.xml

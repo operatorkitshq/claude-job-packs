@@ -1,0 +1,15 @@
+# Claude Job Packs
+
+> Ready-made Claude skill packs by profession (EN + FR), one-time price, by Operator Kits. Independent, not affiliated with Anthropic.
+
+- [Accountant Desk](https://operatorkitshq.github.io/claude-job-packs/claude-for-accountants/): Claude, set up for accountants and accounting firms: 10 skills for the repetitive work, in English and French. 49 EUR.
+- [Property Agent Desk](https://operatorkitshq.github.io/claude-job-packs/claude-for-real-estate-agents/): Claude, set up for real estate agents: listings, leads, viewings, valuations and files, in English and French. 39 EUR.
+- [Counsel Desk](https://operatorkitshq.github.io/claude-job-packs/claude-for-lawyers/): Claude, set up for lawyers and in-house counsel: contract review, clauses, memos, chronologies, demand letters. EN + FR. 59 EUR.
+- [Merchant Desk](https://operatorkitshq.github.io/claude-job-packs/claude-for-online-stores/): Claude, set up for online stores: product pages, support replies, reviews, emails, weekly sales. EN + FR. 39 EUR.
+- [Banker Desk](https://operatorkitshq.github.io/claude-job-packs/claude-for-bankers/): Claude, set up for bankers: credit memos, SME analysis, KYC checks, AML narratives, complaints. EN + FR. 59 EUR.
+- [IT Ops Desk](https://operatorkitshq.github.io/claude-job-packs/claude-for-it-teams/): Claude, set up for IT teams and MSPs: postmortems, ticket replies, change requests, runbooks, outage comms. EN + FR. 49 EUR.
+- [Engineer Desk](https://operatorkitshq.github.io/claude-job-packs/claude-for-engineers/): Claude, set up for engineers and technical project teams: reports, specs, FMEA, site reports, 8D, RFIs. EN + FR. 49 EUR.
+- [All Desks Bundle](https://operatorkitshq.github.io/claude-job-packs/all-desks-bundle/): All seven job packs for Claude: Accountant, Property Agent, Counsel, Merchant, Banker, IT Ops and Engineer. 70 skills, English and French, one price. 199 EUR.
+- [Pro Desk Bundle](https://operatorkitshq.github.io/claude-job-packs/pro-desk-bundle/): All four job packs for Claude: Accountant, Property Agent, Counsel and Merchant. 40 skills, English and French, one price. 129 EUR.
+
+Free sample skills: https://github.com/operatorkitshq/claude-job-packs
